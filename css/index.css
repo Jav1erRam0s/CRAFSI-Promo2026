@@ -397,6 +397,11 @@ body {
   min-height: 100vh;
 }
 
+#body-wait {
+  background-color: var(--default-color-dark-background);
+  color: var(--default-font-color);
+}
+
 #header {
   width: 100%;
   height: 150px;
