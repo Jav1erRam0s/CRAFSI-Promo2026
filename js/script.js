@@ -12,11 +12,9 @@ const divContador = document.getElementById("contador");
 
 function actualizarCuentaRegresiva() {
 
-  console.log('ACTUALIZAR');
   const ahora = new Date();
   const diferencia = fechaObjetivo - ahora;
 
-  console.log(diferencia);
   // Si ya pasaron las 23:00 hs de hoy
   if (diferencia <= 0) {
     bodyWait.style.display = "none";
