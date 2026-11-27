@@ -5,7 +5,8 @@ const bodyWait = document.getElementById("body-wait");
 
 // 1. Establecer la hora objetivo a las 23:00:00 de hoy
 const fechaObjetivo = new Date();
-fechaObjetivo.setHours(23, 0, 0, 0);
+fechaObjetivo.setFullYear(2026, 10, 27)
+fechaObjetivo.setHours(24, 0, 0, 0);
 
 const divContador = document.getElementById("contador");
 
